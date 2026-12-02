@@ -1,5 +1,8 @@
 # 坦克大战 (Tank Battle)
 
+[![Deploy to GitHub Pages](https://github.com/2023AAA/PI/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/2023AAA/PI/actions/workflows/deploy-pages.yml)
+[![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-brightgreen)](https://2023AAA.github.io/PI/)
+
 使用 **Next.js 15 + React 19 + TypeScript + Canvas 2D** 编写的经典坦克大战游戏。
 
 ## 玩法
