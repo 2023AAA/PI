@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "坦克大战",
-  description: "使用 Next.js 与 Canvas 编写的坦克大战游戏",
+  title: "技术爬爬虾大战",
+  description: "使用 Next.js 与 Canvas 编写的技术爬爬虾大战游戏",
 };
 
 export default function RootLayout({
