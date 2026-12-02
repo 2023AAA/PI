@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "build:static": "DEPLOY_TARGET=github-pages next build",
+    "preview": "next start"
   },
   "dependencies": {
     "next": "15.1.6",
